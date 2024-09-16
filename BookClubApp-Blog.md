@@ -1,0 +1,20 @@
+# Week 3 Blog 
+## Book APIs
+This week, I focused on finding an API for the book recommendation portion of the app. I found the [Google Books API](https://developers.google.com/books/docs/v1/getting_started), which seems to be a good option. I need to play around with it more and do more research. I can search by author, title, and subject, which would be useful for recommendations. To search by subject, I used the BISAC subject code list [BISG Code List](https://www.bisg.org/complete-bisac-subject-headings-list). A constraint is that I don't think I have access to all codes for free. It might also be tough to include codes for all possible subjects/genres. However, I could pick some generalized subject codes, and include that in the Book Club App. I used postman to test the connection with the Google Books API, and the connection was established successfully. One possible constraint is that I'm only able to create 12 projects through google (I already used one for a test to get the API key). I'm not sure if this will become a problem or if I only need 1 project for the whole app.
+
+Included an example searching for the Dystopian BISG Subject Code: 
+<img width="1276" alt="Screenshot 2024-09-16 at 3 23 47 AM" src="https://github.com/user-attachments/assets/ac39aa2b-56e3-4313-a9f4-b9fd4e8f1b06">
+
+References: https://stackoverflow.com/questions/48660015/how-to-get-list-of-categories-in-google-books-api
+
+Another API that I found that could be useful is the [Open Library](https://openlibrary.org/dev/docs/api/subjects). This API also allows me to search by subject. However, this API claims to be experimental and that things might change. I'm not sure if it's a reliable option. This API doesn't seem to have any constraints for amount of times being called. An advantage of the Open Library is that I can search for the subject by name, which could be more efficient. I was also able to create a successful connection using Postman.
+
+Included an example of searching for the 'mystery' subject: 
+<img width="1277" alt="Screenshot 2024-09-16 at 3 40 21 AM" src="https://github.com/user-attachments/assets/82d27fed-dc6c-4d80-8aea-ddba9a9e4e02">
+
+I will continue to do more research/testing to decide which API would be the best fit for the project. 
+
+## Flutter vs React Native 
+I haven't fully decided yet - discuss with Professor Obermyer. I read on Reddit that Flutter is better for building and more user friendly, but that React teaches users skills that are good for the industry. I read that the ecosystem is clunky and hard to use. 
+
+I just emailed Professor Malone to get her thoughts - waiting for her response.
