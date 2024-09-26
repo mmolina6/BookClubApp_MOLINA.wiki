@@ -18,3 +18,8 @@ I will continue to do more research/testing to decide which API would be the bes
 I haven't fully decided yet - discuss with Professor Obermyer. I read on Reddit that Flutter is better for building and more user friendly, but that React teaches users skills that are good for the industry. I read that the ecosystem is clunky and hard to use. 
 
 I just emailed Professor Malone to get her thoughts - waiting for her response.
+
+# Week 4 Blog 
+This week, I focused on cleaning up my NFRs and FRs. I added the T-shirt sizes and organizing them by priority. I also came up with a rough estimate of how many book clubs the app would need to handle. I googled the amount of GoodReads members and divided by 10 (which is the average size of a book club). I also researched an API that would give me book recommendations, but I couldn't find anything good. I will continue to search, but it seems like there are limited options. I found an NYT one that seemed good, but the API returns links that lead to NYT articles of the reviews. However, to read the articles, the user would need to have an NYT account. I don't like this because then not all users would have access to the reviews. 
+
+Still researching between Flutter and React Native. Had a chat with Nick L and he gave me some good tips/advice. Will do some some quick tutorials in the next couple of days to finalize the decision.  
