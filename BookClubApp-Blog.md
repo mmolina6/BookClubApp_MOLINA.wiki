@@ -22,4 +22,9 @@ I just emailed Professor Malone to get her thoughts - waiting for her response.
 # Week 4 Blog 
 This week, I focused on cleaning up my NFRs and FRs. I added the T-shirt sizes and organizing them by priority. I also came up with a rough estimate of how many book clubs the app would need to handle. I googled the amount of GoodReads members and divided by 10 (which is the average size of a book club). I also researched an API that would give me book recommendations, but I couldn't find anything good. I will continue to search, but it seems like there are limited options. I found an NYT one that seemed good, but the API returns links that lead to NYT articles of the reviews. However, to read the articles, the user would need to have an NYT account. I don't like this because then not all users would have access to the reviews. 
 
-Still researching between Flutter and React Native. Had a chat with Nick L and he gave me some good tips/advice. Will do some some quick tutorials in the next couple of days to finalize the decision.  
+Still researching between Flutter and React Native. Had a chat with Nick L and he gave me some good tips/advice. Will do some some quick tutorials in the next couple of days to finalize the decision. 
+
+# Week 5 Blog
+This week, I focused on getting a refresher on JavaScript and some exposure to ReactNative. I did the CodeAcademy 'Learn JavaScript' course, which claimed to be free. However, once I got about halfway through, it asked for payment. I couldn't finish the entire course, but I did feel like the half of the course I did gave me a good review of JavaScript. I looked through the ReactNative tutorial that Professor Malone sent me, and I found a good YouTube tutorial. It is kind of long, but it's a good detailed resource. 
+
+I did run into an issue when I went to download ReactNative. It turns out that I also need to download XCode to get full functionality. I looked into going back to Flutter, but it seems like I would also need XCode. I'll continue to do research on this issue. 
