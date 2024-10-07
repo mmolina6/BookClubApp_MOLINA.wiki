@@ -32,3 +32,5 @@ I did run into an issue when I went to download ReactNative. It turns out that I
 I continued to look into the issue, and I found out that I can use the [Expo](https://expo.dev/) framework to build the app. However, from the research that I made, it seems like I still need to download XCode to be able to see my app. I think they call it an 'emulator'. I reached out to Nick to get his thoughts on this issue, and he referred to XCode as a 'necessary evil' (LOL). He did mention that I could use AndriodStudio and get away with not downloading XCode. However, I think if I want to deploy an iOS app, I might need XCode anyways. 
 
 I was able to clone my repo locally and create a project on my desktop. I've also connected it to VSCode, but I would like to go over that and make sure I have everything set up correctly! 
+
+If I do end up downloading XCode, I might use that instead of VSCode, but TBD.
