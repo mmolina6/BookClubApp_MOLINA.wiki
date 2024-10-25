@@ -34,3 +34,6 @@ I continued to look into the issue, and I found out that I can use the [Expo](ht
 I was able to clone my repo locally and create a project on my desktop. I've also connected it to VSCode, but I would like to go over that and make sure I have everything set up correctly! 
 
 If I do end up downloading XCode, I might use that instead of VSCode, but TBD.
+
+# Week 7 
+I ended up solidifying my decision to use ReactNative. I figured out how to set up ReactNative without having to download Xcode. I was also able to see my app on my phone, which I will be using for testing/looking at what I've done. I'm currently working on setting up the API and getting some communication. It's a little challenging to get used to the newish syntax, but similar to things I've seen before. The tutorial also helped. 
