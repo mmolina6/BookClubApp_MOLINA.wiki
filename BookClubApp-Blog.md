@@ -37,3 +37,6 @@ If I do end up downloading XCode, I might use that instead of VSCode, but TBD.
 
 # Week 7 
 I ended up solidifying my decision to use ReactNative. I figured out how to set up ReactNative without having to download Xcode. I was also able to see my app on my phone, which I will be using for testing/looking at what I've done. I'm currently working on setting up the API and getting some communication. It's a little challenging to get used to the newish syntax, but similar to things I've seen before. The tutorial also helped. 
+
+# Week 8 
+This week, I worked on fully setting up my project (files & folders). I've also been working on creating tabs on the bottom of the screen of the app. I decided to do this first so that I can set up the organization of the app, and decide where I want the book recommendations to go. I'm thinking of having a home screen where the user will see their current book clubs, with a plus button on the bottom right to add a new one. Then, another page will allow users to browse for book recommendations. This other page will be accessed through the bottom tabs! 
