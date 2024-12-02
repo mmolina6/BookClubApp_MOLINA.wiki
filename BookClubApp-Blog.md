@@ -47,3 +47,5 @@ I continued to work on the bottom tabs and spent some time working on the design
 I've also been thinking about the design of the app. I've settled on doing a blue theme (mostly baby blue) with a modern look and icons. All buttons will have rounded edges. 
 
 I also started my outline for the final report. 
+
+I also had some issues with the version of Expo and I had to spend some time fixing it. A couple weeks later I had another issue with it, so I spent some more time fixing it. I just updated it through terminal on VScode.
