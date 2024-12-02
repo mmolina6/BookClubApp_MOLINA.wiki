@@ -40,3 +40,10 @@ I ended up solidifying my decision to use ReactNative. I figured out how to set 
 
 # Week 8 
 This week, I worked on fully setting up my project (files & folders). I've also been working on creating tabs on the bottom of the screen of the app. I decided to do this first so that I can set up the organization of the app, and decide where I want the book recommendations to go. I'm thinking of having a home screen where the user will see their current book clubs, with a plus button on the bottom right to add a new one. Then, another page will allow users to browse for book recommendations. This other page will be accessed through the bottom tabs! 
+
+# November
+I continued to work on the bottom tabs and spent some time working on the design of the app. I brainstormed the structure of the app and how I want to set it up. I decided to have 2 bottom tabs: a home tab and an explore tab. The home tab will display all current book clubs and an add button on the bottom right to join a new book club. The explore tab will allow users to look up book recommendations based on a title of a book they liked, an author, or a genre (subject). 
+
+I've also been thinking about the design of the app. I've settled on doing a blue theme (mostly baby blue) with a modern look and icons. All buttons will have rounded edges. 
+
+I also started my outline for the final report. 
