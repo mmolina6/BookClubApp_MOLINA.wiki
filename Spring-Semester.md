@@ -1,0 +1,4 @@
+# January 10th - February 10th
+Worked on designing the logo of the app. Used Canva and a free icon to design the logo. Might make more changes later, but, for now, will keep it. Still working on completing the API Call. I think the call is being made, but I still need to figure out how to render the data and display it. Also been working on a splash screen, which displays the logo and then disappears after a short period of time. After the splash screen disappears, it will lead to the home page. Still figuring out how to connect the two. Also looked into the backend services. Researched Firebase and AWS. Ultimately decided to go with Firebase because, I believe, it would be enough for what I'm trying to do! 
+
+**Next week**: Will finish rendering the data from the API call. I have been doing research and I think I'm pretty close. Will start implementing Firebase. Will start doing research on how to create the groups based on random codes. 
