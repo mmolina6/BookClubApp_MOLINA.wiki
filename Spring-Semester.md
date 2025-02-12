@@ -10,7 +10,4 @@ I do want to make something fancier, but I would have to do research on what too
 **Next week**: Will finish rendering the data from the API call. I have been doing research and I think I'm pretty close. Will start implementing Firebase. Will start doing research on how to create the groups based on random codes. 
 
 **Links I want to come back to**: 
-[Expo Splash Screen](https://docs.expo.dev/versions/latest/sdk/splash-screen/)
-[Animating Splash Screen](https://medium.com/@qa.sixsigma/animating-your-first-impression-a-guide-to-creating-a-stunning-splash-screen-in-react-native-70f96c020d0a) 
-[React Native Docs](https://reactnavigation.org/docs/getting-started/) 
-[React Native Naviagation](https://reactnavigation.org/docs/hello-react-navigation/?config=static)
+[Expo Splash Screen](https://docs.expo.dev/versions/latest/sdk/splash-screen/) | [Animating Splash Screen](https://medium.com/@qa.sixsigma/animating-your-first-impression-a-guide-to-creating-a-stunning-splash-screen-in-react-native-70f96c020d0a) | [React Native Docs](https://reactnavigation.org/docs/getting-started/) | [React Native Navigation](https://reactnavigation.org/docs/hello-react-navigation/?config=static)
