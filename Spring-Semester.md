@@ -36,3 +36,4 @@ Original Error:
 
 Steps taken: 
 
+Also, had issues with how the past logo was shaped; it was not a square so I was getting an error. For the new logo, I made sure to check in Mac Preview that the size was a perfect square. I also had an error in my firebaseConfig file where I was not initializing firebaseAuth correctly (on line 25, I had getAuth instead of initializeAuth).
