@@ -23,7 +23,7 @@ Worked on designing a whiteboard UI, and did some research on online templates f
 
 Also researched how to build groups/channels with React Native. Had originally planned to let the user create a group (similar to Kahoot). However, after some consideration, I have decided to have a more 'channel' feel to the groups (similar to Microsoft Teams). In this case, the users will be allowed to send in their picks, see the pick of the month, and send in polls for either calendar availability or pick of the month. 
 
-** New logo **: 
+**New logo**: 
 ![Remove background project](https://github.com/user-attachments/assets/89ad9dc5-940f-4eab-8b75-e8978ed912cd)
 
 ***
