@@ -11,3 +11,28 @@ I do want to make something fancier, but I would have to do research on what too
 
 **Links I want to come back to**: 
 [Expo Splash Screen](https://docs.expo.dev/versions/latest/sdk/splash-screen/) | [Animating Splash Screen](https://medium.com/@qa.sixsigma/animating-your-first-impression-a-guide-to-creating-a-stunning-splash-screen-in-react-native-70f96c020d0a) | [React Native Docs](https://reactnavigation.org/docs/getting-started/) | [React Native Navigation](https://reactnavigation.org/docs/hello-react-navigation/?config=static)
+
+# February, March, and April 
+Redesigned the logo, with a new name in mind. The name for the app is now NovelNet - emphasizing the connection that this app allows. The name and logo were both created using GeminiAI. Finished rendering the data from the API, however, this page needs some tweaking. Want to bring in the covers of the book. Also, the code for the API call doesn't work completely - still has some issues with connectivity. 
+
+Also built out the splash screen, originally with the old logo (in the previous page), but has now been updated with the new logo. I will attach the new logo to the end of this page. 
+
+Also created a project with Firebase and created a Cloud Firestore db, with the necessary collections for the groups and books. I also created a login page which utilizes firebase auth to authenticate a user. 
+
+Worked on designing a whiteboard UI, and did some research on online templates for use. Found some that I like, especially for the profile page. 
+
+Also researched how to build groups/channels with React Native. Had originally planned to let the user create a group (similar to Kahoot). However, after some consideration, I have decided to have a more 'channel' feel to the groups (similar to Microsoft Teams). In this case, the users will be allowed to send in their picks, see the pick of the month, and send in polls for either calendar availability or pick of the month. 
+
+** New logo **: 
+![Remove background project](https://github.com/user-attachments/assets/89ad9dc5-940f-4eab-8b75-e8978ed912cd)
+
+***
+
+# May 
+Finished the login page and the UI (might update UI later to match the rest of the application). However, had some issues with Expo and dependency versions. After much trial and error, I was able to fix the error. 
+
+Original Error: 
+[ConfigError.txt](https://github.com/user-attachments/files/20019398/ConfigError.txt)
+
+Steps taken: 
+
