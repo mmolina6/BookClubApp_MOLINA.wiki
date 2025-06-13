@@ -37,3 +37,8 @@ Original Error:
 Steps taken: 
 
 Also, had issues with how the past logo was shaped; it was not a square so I was getting an error. For the new logo, I made sure to check in Mac Preview that the size was a perfect square. I also had an error in my firebaseConfig file where I was not initializing firebaseAuth correctly (on line 25, I had getAuth instead of initializeAuth).
+
+# Summer - Update 1
+Got the splash screen working correctly (light blue background and loading screen), with the correct logo. The logo has been updated and the name has been officially chosen as 'Novel Net'. I tried to implement a login screen to save the users data. However, I ran into a plethora of errors due to this. Basically, to run firebase auth, I had to do a development build. Then, I had to do npx expo run:android in Android studio to get the app to pop up on the emulator. Initially, I was able to get it to run properly. However, it eventually broke due to maven/gradle inconsistencies. Despite my best efforts to fix it, I was unable to do so. Due to time constraints, I decided to remove the login page for now, and file it away under features for the future. 
+
+At this point, I'm able to successfully run the app using Expo Go.
